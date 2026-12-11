@@ -1,0 +1,10 @@
+line-length = 100
+target-version = "py39"
+
+[lint]
+select = ["E", "F", "W", "I"]
+
+[lint.per-file-ignores]
+# A pre-existing test assigns the exit code without using it. The test file
+# is left exactly as it was, so the unused variable is tolerated there.
+"tests/test_cli.py" = ["F841"]

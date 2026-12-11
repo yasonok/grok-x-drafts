@@ -1,0 +1,4 @@
+# Runtime dependencies: none, the package uses the Python standard library.
+# pytest is needed to run the test suite, ruff is needed to run the linter.
+pytest>=8.0
+ruff>=0.6
